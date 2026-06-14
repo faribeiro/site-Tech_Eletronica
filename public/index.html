@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistência Técnica</title>
+
+  <link rel="stylesheet" href="/css/CSS.css">
+</head>
+
+<body>
+
+<nav id="navbar">
+  <div class="nav-container">
+    <h2 class="logo">Tech Eletrônica </h2>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#sobre">Sobre</a>
+    </div>
+  </div>
+</nav>  
+
+<header id="inicio">
+  <h1>Assistência Técnica Especializada</h1>
+  <p>Reparo rápido e confiável em equipamentos industriais</p>
+
+  <a href="https://wa.me/5511999999999" class="btn whatsapp">
+    WhatsApp
+  </a>
+
+  <a href="mailto:seuemail@email.com" class="btn email">
+    E-mail
+  </a>
+</header>
+
+<section id="servicos" class="container reveal">
+  <h2>Serviços</h2>
+
+  <div class="grid">
+    <div class="card reveal">🔧 Liquidificadores Industriais</div>
+    <div class="card reveal">🔪 Cortadores de Frios</div>
+    <div class="card reveal">⚙️ Equipamentos Comerciais</div>
+  </div>
+</section>
+
+<section id="consulta" class="container reveal">
+  <h2>Consultar Ordem</h2>
+
+  <div class="box">
+    <input type="text" id="order" placeholder="Número do pedido">
+    <button onclick="checkStatus()">Consultar</button>
+    <p id="result"></p>
+  </div>
+</section>
+
+<section id="orcamento" class="container reveal">
+  <h2>Solicitar Orçamento</h2>
+
+  <div class="box">
+    <form onsubmit="enviarOrcamento(event)">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="text" id="telefone" placeholder="Telefone" required>
+      <input type="text" id="equipamento" placeholder="Equipamento" required>
+      <textarea id="problema" placeholder="Descreva o problema" required></textarea>
+
+      <button type="submit">Enviar via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+
+<section id="sobre" class="container reveal">
+  <h2>Sobre Nós</h2>
+
+  <div class="card">
+    <p>
+      Atendimento especializado em equipamentos industriais, com foco em rapidez,
+      qualidade e transparência. Trabalhamos com liquidificadores industriais,
+      cortadores de frios e diversos equipamentos comerciais.
+    </p>
+  </div>
+</section>
+
+
+<footer>
+  <p>© 2026 Assistência Técnica</p>
+</footer>
+<a href="https://wa.me/5511999999999?text=Olá,%20vim%20pelo%20site%20e%20preciso%20de%20orçamento"
+   class="whatsapp-float"
+   target="_blank">
+  <span class="whatsapp-icon">💬</span>
+  <span class="whatsapp-text">Fale conosco</span>
+</a>
+
+<script src="/js/JS.js"></script>
+
+</body>
+</html>
